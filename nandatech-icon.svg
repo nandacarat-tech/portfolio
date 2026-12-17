@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <defs>
+    <linearGradient id="cyan-grad" x1="74" y1="14" x2="92" y2="29" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#79d2da"/>
+      <stop offset="100%" stop-color="#b6f1f5"/>
+    </linearGradient>
+  </defs>
+  <polygon points="8.0,85.74 40.62,14.03 58.71,46.65 69.66,23.41 75.47,23.41 58.94,57.82 41.06,25.87 14.03,85.74" fill="#061836"/>
+  <polygon points="40.84,42.18 59.16,74.13 77.48,33.69 83.29,33.69 59.83,85.97 38.38,47.99" fill="#061836"/>
+  <polygon points="73.9,14.03 92.0,14.03 85.3,29.0 79.71,29.0 84.18,19.39 71.89,19.39" fill="url(#cyan-grad)"/>
+</svg>
