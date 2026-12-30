@@ -63,6 +63,26 @@ Este documento é a fonte única de verdade compartilhada entre todas as convers
     - **Diretriz de Identidade Visual de Produtos vs. Hub:** O logotipo original do Atlas ERP foi preservado e restaurado em `static/images/logo.jpg`. O logotipo oficial da NandaTech (`static/images/nandatech_logo.jpg`) atua como a assinatura corporativa no rodapé com o selo *"Produzido com ❤️ por NandaTech"*. Cada produto do ecossistema mantém sua própria marca de produto.
     - Commits e push realizados com sucesso em `nandacarat-tech/AtlasERP`.
 
+### Sessão — Vetorização do Ícone NandaTech sem Fundo (2026-12-15)
+- **Tópico:** Criação das versões vetorizadas (SVG) e transparentes (PNG) do monograma oficial NandaTech para uso em tamanho reduzido (ex: rodapé/selo do `cln-app` e CorelDRAW).
+- **O que foi realizado:**
+  - Extraída a geometria exata do monograma original (`nandatech_logo.jpg`) em 3 polígonos vetoriais limpos (`viewBox="0 0 100 100"`), sem fundo e sem texto miúdo.
+  - Criados os arquivos prontos para uso:
+    - `nandatech-icon.svg` e `nandatech-icon.png` (Azul Marinho `#061836` + Ciano Platina — ideal para fundos claros e edição no CorelDRAW).
+    - `nandatech-icon-light.svg` e `nandatech-icon-light.png` (Branco `#FFFFFF` + Ciano Platina — ideal para fundos escuros, como o selo azul do `cln-app`).
+
+### Sessão — Planejamento Empresarial 2027 & Redesign de Alta Conversão (2026-12-30)
+- **Tópico:** Estruturação do plano de negócios 2027 (Pequenos + Médios + transição fiscal MEI → ME) e reformulação completa do site `nandatech.com.br`.
+- **O que foi realizado:**
+  - Criado o [PLANO_EMPRESARIAL_2027.md](file:///c:/Fernanda/PLANO_EMPRESARIAL_2027.md) com Business Model Canvas, SWOT, Escada de Valor, Projeção Financeira 12 meses, Plano de 90 dias e estratégia legal MEI → ME com Fator R.
+  - Reformulação completa de `index.html`, `style.css` e `script.js` com foco em CRO:
+    - Tema Claro Editorial executivo como padrão (com alternador para modo escuro mantido).
+    - Dois caminhos comerciais claros: **Vitrines Editoriais de Vendas** (Pequenos Negócios) e **Site + Sistema de Gestão Sob Medida** (Empresas Médias).
+    - Portfólio transparente com selos reais: **CLN Eventos** (`Case Real em Produção`, incluindo Financeiro com Contas a Pagar e Receber), **Confectah Ecobags** (`Em Implantação` — Provador Interativo) e **Olivia's Doces** (`Em Implantação` — SEO Local).
+    - **Atlas ERP** movido para seção própria de **Laboratório de Capacidade** com selo `Demo Interativa • Ambiente Simulado` e nota explícita de dados fictícios.
+    - Adicionada seção "Como Funciona em 3 Passos" para quebra de objeções.
+  - Publicado em produção no GitHub Pages (`nandatech.com.br`).
+
 ---
 
 

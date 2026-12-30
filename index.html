@@ -3,20 +3,20 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>NandaTech | Engenharia de Software, Cloud & Sistemas Corporativos</title>
-    
+    <title>NandaTech | Sites Sob Medida que Vendem & Sistemas de Gestão</title>
+
     <!-- Redirecionamento Automático para HTTPS Seguro -->
     <script>
         if (window.location.protocol === 'http:' && window.location.hostname !== 'localhost' && window.location.hostname !== '127.0.0.1') {
             window.location.replace('https://' + window.location.hostname + window.location.pathname + window.location.search + window.location.hash);
         }
     </script>
-    
+
     <!-- Metadados de SEO e Open Graph -->
-    <meta name="description" content="NandaTech: Soluções corporativas escaláveis, DevOps e automação inteligente. Conheça o Atlas ERP em produção no Google Cloud e nossas soluções em tecnologia.">
+    <meta name="description" content="NandaTech: Sites editoriais sob medida que convertem no WhatsApp (com custo zero de servidor) e sistemas de gestão sob medida para empresas em crescimento.">
     <meta name="author" content="Fernanda Caratanasov | NandaTech">
-    <meta property="og:title" content="NandaTech | Soluções Corporativas, DevOps & Atlas ERP">
-    <meta property="og:description" content="Engenharia de software de alta performance, nuvem escalável e sistemas de gestão empresarial. Acesse a demonstração do Atlas ERP ao vivo.">
+    <meta property="og:title" content="NandaTech | Sites Sob Medida & Sistemas de Gestão">
+    <meta property="og:description" content="Do pequeno negócio que precisa de uma vitrine profissional à empresa em crescimento que precisa de gestão integrada sob medida.">
     <meta property="og:image" content="nandatech_logo.jpg">
     <meta property="og:url" content="https://nandatech.com.br">
     <meta property="og:type" content="website">
@@ -27,28 +27,26 @@
     <link rel="icon" type="image/png" href="nandatech-icon.png?v=2">
     <link rel="apple-touch-icon" href="nandatech-icon.png?v=2">
 
-    <!-- Tipografia Google Fonts (Plus Jakarta Sans) -->
+    <!-- Tipografia Google Fonts (Space Grotesk + Plus Jakarta Sans) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
 
     <!-- Ícones Font Awesome 6 -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    
-    <!-- CSS Customizado -->
-    <link rel="stylesheet" href="style.css?v=5">
-</head>
-<body class="dark-theme">
 
-    <!-- Barra de Navegação Flutuante -->
+    <!-- CSS Customizado -->
+    <link rel="stylesheet" href="style.css?v=6">
+</head>
+<body class="light-theme">
+
+    <!-- Barra de Navegação -->
     <nav class="navbar" id="navbar">
         <div class="nav-container">
-            <a href="#hero" class="brand-logo" aria-label="NandaTech Home">
+            <a href="#hero" class="brand-logo" aria-label="NandaTech Início">
                 <svg class="logo-symbol" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <!-- Estrutura principal do N estilizado -->
                     <path d="M22 78L48 24L65 58L54 74" stroke="url(#logo-navy-grad)" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
                     <path d="M54 74L74 38" stroke="url(#logo-navy-grad)" stroke-width="9" stroke-linecap="round"/>
-                    <!-- Ponta angular ascendente em ciano platina -->
                     <path d="M68 24L82 24L82 38" stroke="#38bdf8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
                     <defs>
                         <linearGradient id="logo-navy-grad" x1="20" y1="20" x2="80" y2="80" gradientUnits="userSpaceOnUse">
@@ -61,20 +59,19 @@
             </a>
 
             <div class="nav-menu" id="nav-menu">
-                <a href="#hero" class="nav-link">Início</a>
-                <a href="#atlas-erp" class="nav-link highlight-link">Atlas ERP</a>
-                <a href="#cln-app" class="nav-link">CLN App</a>
                 <a href="#solucoes" class="nav-link">Soluções</a>
-                <a href="#sobre" class="nav-link">Liderança</a>
+                <a href="#portfolio" class="nav-link">Portfólio</a>
+                <a href="#laboratorio" class="nav-link">Laboratório</a>
+                <a href="#sobre" class="nav-link">Sobre</a>
                 <a href="#contato" class="nav-link">Contato</a>
             </div>
 
             <div class="nav-actions">
                 <button id="toggle-theme" class="theme-toggle-btn" aria-label="Alternar Tema Claro/Escuro" title="Alternar Tema">
-                    <i class="fa-solid fa-sun"></i>
+                    <i class="fa-solid fa-moon"></i>
                 </button>
-                <a href="https://erpatlas.nandatech.com.br" target="_blank" rel="noopener noreferrer" class="btn-nav-cta">
-                    <span class="live-dot"></span> Acessar ERP
+                <a href="https://wa.me/5511970366918?text=Oi%20Fernanda!%20Vim%20pelo%20site%20da%20NandaTech%20e%20gostaria%20de%20conversar%20sobre%20um%20projeto." target="_blank" rel="noopener noreferrer" class="btn-nav-cta">
+                    <i class="fa-brands fa-whatsapp"></i> Pedir Diagnóstico
                 </a>
                 <button class="mobile-toggle" id="mobile-toggle" aria-label="Abrir Menu">
                     <i class="fa-solid fa-bars"></i>
@@ -87,381 +84,408 @@
     <header class="hero-section" id="hero">
         <div class="hero-glow-bg"></div>
         <div class="container hero-container">
-            <div class="hero-badge fade-in">
+            <div class="hero-badge">
                 <span class="badge-dot"></span>
-                <span>Ambiente Cloud Run em Produção Ativa</span>
+                <span>Estúdio Digital &amp; Engenharia de Gestão</span>
             </div>
-            
-            <h1 class="hero-title fade-in-up">
-                Engenharia de Software, Cloud & <span class="gradient-text">Soluções Corporativas</span>
+
+            <h1 class="hero-title">
+                Sites sob medida que <span class="accent-text">vendem</span>.<br>
+                Sistemas que <span class="accent-text">organizam</span> sua empresa.
             </h1>
 
-            <p class="hero-subtitle fade-in-up delay-1">
-                Desenvolvemos sistemas empresariais robustos, pipelines de automação e infraestrutura em nuvem de alta disponibilidade. Da visão operacional de negócios à execução técnica de ponta a ponta.
+            <p class="hero-subtitle">
+                Do pequeno negócio que precisa de uma vitrine profissional com custo zero de servidor à empresa em crescimento que precisa de um sistema de gestão integrado sob medida.
             </p>
 
-            <div class="hero-cta-group fade-in-up delay-2">
-                <a href="https://erpatlas.nandatech.com.br" target="_blank" rel="noopener noreferrer" class="btn btn-primary" id="btn-live-erp">
-                    <i class="fa-solid fa-rocket"></i> Acessar Atlas ERP (Live Demo)
+            <div class="hero-cta-group">
+                <a href="#solucoes" class="btn btn-primary">
+                    <i class="fa-solid fa-compass"></i> Ver Soluções &amp; Planos
                 </a>
-                <a href="#solucoes" class="btn btn-secondary">
-                    <i class="fa-solid fa-layer-group"></i> Nossas Soluções
+                <a href="#portfolio" class="btn btn-secondary">
+                    <i class="fa-solid fa-briefcase"></i> Ver Projetos Reais
                 </a>
             </div>
 
-            <!-- Faixa de Métricas Reais do Sistema -->
-            <div class="metrics-strip fade-in-up delay-3">
+            <!-- Faixa de Diferenciais Reais -->
+            <div class="metrics-strip">
                 <div class="metric-item">
                     <div class="metric-value">100%</div>
-                    <div class="metric-label">Cloud-Native (GCP)</div>
+                    <div class="metric-label">Sob Medida (Zero Template)</div>
                 </div>
                 <div class="metric-divider"></div>
                 <div class="metric-item">
-                    <div class="metric-value">500+</div>
-                    <div class="metric-label">Registros e Frota Ativa</div>
+                    <div class="metric-value">R$ 0/mês</div>
+                    <div class="metric-label">De Servidor em Vitrines</div>
                 </div>
                 <div class="metric-divider"></div>
                 <div class="metric-item">
-                    <div class="metric-value">166</div>
-                    <div class="metric-label">Testes Automatizados</div>
+                    <div class="metric-value">WhatsApp</div>
+                    <div class="metric-label">Orçamento Direto no Celular</div>
                 </div>
                 <div class="metric-divider"></div>
                 <div class="metric-item">
-                    <div class="metric-value">OWASP</div>
-                    <div class="metric-label">Auditoria e Blindagem</div>
+                    <div class="metric-value">360°</div>
+                    <div class="metric-label">Da Vitrine ao Sistema Interno</div>
                 </div>
             </div>
         </div>
     </header>
 
     <main>
-        <!-- Seção Flagship: Atlas ERP -->
-        <section class="section flagship-section" id="atlas-erp">
-            <div class="container">
-                <div class="section-header">
-                    <div class="section-tag"><i class="fa-solid fa-star"></i> Produto Principal em Produção</div>
-                    <h2 class="section-title">Atlas ERP — Gestão Empresarial Integrada</h2>
-                    <p class="section-desc">
-                        Uma plataforma corporativa completa desenvolvida sob arquitetura em nuvem escalável, com controle de frotas, emissão fiscal, finanças estruturadas e segurança institucional.
-                    </p>
-                </div>
-
-                <div class="flagship-card">
-                    <div class="flagship-content">
-                        <div class="flagship-badge">
-                            <i class="fa-solid fa-server"></i> Google Cloud Run & Cloud SQL MySQL 8.4
-                        </div>
-
-                        <h3>Conectando Operações Reais a Resultados Mensuráveis</h3>
-                        <p>
-                            O <strong>Atlas ERP</strong> foi concebido para eliminar a fragmentação de processos operacionais através de módulos nativamente integrados, alta velocidade de resposta e auditoria imutável.
-                        </p>
-
-                        <div class="feature-checklist">
-                            <div class="checklist-item">
-                                <i class="fa-solid fa-truck-fast"></i>
-                                <div>
-                                    <strong>Gestão de Frotas & Telemetria:</strong> Monitoramento de 30 veículos, 25 motoristas habilitados e rotas ativas com rastreamento.
-                                </div>
-                            </div>
-
-                            <div class="checklist-item">
-                                <i class="fa-solid fa-file-invoice-dollar"></i>
-                                <div>
-                                    <strong>Emissão & Validação de NF-e:</strong> Pedidos de venda com faturamento integrado e validação fiscal padrão SEFAZ.
-                                </div>
-                            </div>
-
-                            <div class="checklist-item">
-                                <i class="fa-solid fa-chart-pie"></i>
-                                <div>
-                                    <strong>Financeiro & DRE Dinâmico:</strong> Demonstração do Resultado (DRE), segregação de receitas e conciliação bancária.
-                                </div>
-                            </div>
-
-                            <div class="checklist-item">
-                                <i class="fa-solid fa-shield-halved"></i>
-                                <div>
-                                    <strong>Segurança & Auditoria (OWASP):</strong> RBAC multinível, trilha de auditoria imutável em SQL e proteção anti-spoofing.
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- Stack de Tecnologias Usada -->
-                        <div class="tech-stack-row">
-                            <span class="tech-tag"><i class="fa-brands fa-python"></i> Python 3.11</span>
-                            <span class="tech-tag"><i class="fa-solid fa-flask"></i> Flask & SQLAlchemy</span>
-                            <span class="tech-tag"><i class="fa-solid fa-database"></i> MySQL 8.4 LTS</span>
-                            <span class="tech-tag"><i class="fa-brands fa-google"></i> Cloud Run</span>
-                            <span class="tech-tag"><i class="fa-brands fa-docker"></i> Docker</span>
-                            <span class="tech-tag"><i class="fa-solid fa-vial-circle-check"></i> 166 Pytest</span>
-                        </div>
-
-                        <!-- Ações de Demonstração -->
-                        <div class="flagship-actions">
-                            <a href="https://erpatlas.nandatech.com.br" target="_blank" rel="noopener noreferrer" class="btn btn-primary" title="Abrir demonstração ao vivo do Atlas ERP">
-                                <i class="fa-solid fa-arrow-up-right-from-square"></i> Acessar Live Demo
-                            </a>
-                            <a href="https://github.com/nandacarat-tech/AtlasERP" target="_blank" rel="noopener noreferrer" class="btn btn-outline" title="Ver repositório no GitHub">
-                                <i class="fa-brands fa-github"></i> Ver no GitHub
-                            </a>
-                        </div>
-                        <div class="domain-note">
-                            <i class="fa-solid fa-circle-info"></i> Endereço em produção: <code>erpatlas.nandatech.com.br</code>
-                        </div>
-                    </div>
-
-                    <div class="flagship-visual">
-                        <div class="app-mockup-frame">
-                            <div class="mockup-header">
-                                <div class="mockup-dots">
-                                    <span class="dot-red"></span>
-                                    <span class="dot-yellow"></span>
-                                    <span class="dot-green"></span>
-                                </div>
-                                <div class="mockup-url">https://erpatlas.nandatech.com.br/dashboard</div>
-                            </div>
-                            <div class="mockup-body">
-                                <div class="mockup-card-metric">
-                                    <span>Clientes Ativos</span>
-                                    <strong>500 Clientes</strong>
-                                    <div class="mini-bar"><div class="mini-fill fill-1"></div></div>
-                                </div>
-                                <div class="mockup-card-metric">
-                                    <span>Frotas em Operação</span>
-                                    <strong>27 Veículos Ativos</strong>
-                                    <div class="mini-bar"><div class="mini-fill fill-2"></div></div>
-                                </div>
-                                <div class="mockup-card-metric">
-                                    <span>Rotas em Andamento</span>
-                                    <strong>15 Entregas em Rota</strong>
-                                    <div class="mini-bar"><div class="mini-fill fill-3"></div></div>
-                                </div>
-                                <div class="mockup-status-box">
-                                    <i class="fa-solid fa-check-circle"></i>
-                                    <div>
-                                        <p><strong>Cloud Run Service Health: OK</strong></p>
-                                        <p class="text-muted">Cloud SQL MySQL 8.4 Connected • Latência 22ms</p>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Seção Case Corporativo: CLN App -->
-        <section class="section cln-section" id="cln-app">
-            <div class="container">
-                <div class="section-header">
-                    <div class="section-tag"><i class="fa-solid fa-sparkles"></i> Case Real em Produção</div>
-                    <h2 class="section-title">CLN App — Gestão 360° para Eventos Corporativos</h2>
-                    <p class="section-desc">
-                        Plataforma corporativa sob medida para operações de gastronomia, logística de pavilhões e gestão de staff em grandes feiras e congressos de negócios.
-                    </p>
-                </div>
-
-                <div class="flagship-card cln-card">
-                    <div class="flagship-content">
-                        <div class="flagship-badge">
-                            <i class="fa-solid fa-rocket"></i> Em Produção • Área Pública + Gestão Privada
-                        </div>
-
-                        <h3>Do Orçamento Comercial ao Dossiê Operacional no Estande</h3>
-                        <p>
-                            O <strong>CLN App</strong> centraliza ponta a ponta a rotina de uma operação real de eventos corporativos — conectando vendas, cozinha central, almoxarifado, compras, escalas de equipe e financeiro em uma única arquitetura moderna.
-                        </p>
-
-                        <div class="feature-checklist">
-                            <div class="checklist-item">
-                                <i class="fa-solid fa-file-signature"></i>
-                                <div>
-                                    <strong>Simulador Comercial & Contratos Digitais:</strong> Montagem de cardápios, dimensionamento automático de equipe, geração de PDFs timbrados, conformidade LGPD e validação de CPF/CNPJ (incluindo o novo padrão alfanumérico RFB 2026).
-                                </div>
-                            </div>
-
-                            <div class="checklist-item">
-                                <i class="fa-solid fa-kitchen-set"></i>
-                                <div>
-                                    <strong>Cozinha Central, OCR & Logística:</strong> Ordens de produção e <em>mise en place</em> automatizados, digitalização de fichas técnicas via OCR, controle de almoxarifado por kits e romaneio de carga/devolução.
-                                </div>
-                            </div>
-
-                            <div class="checklist-item">
-                                <i class="fa-solid fa-users-gear"></i>
-                                <div>
-                                    <strong>Gestão de Staff & Trava Contratual:</strong> Escalas hierárquicas por feira e estande com travas de segurança que liberam a Carta de Credenciamento apenas com 100% da equipe obrigatória alocada.
-                                </div>
-                            </div>
-
-                            <div class="checklist-item">
-                                <i class="fa-solid fa-chart-line"></i>
-                                <div>
-                                    <strong>CRM Executivo & Dossiê 360°:</strong> Pipeline comercial com radar de grandes feiras, acompanhamento pós-contrato em 6 verticais operacionais e controle de faturamento por etapas.
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- Stack de Tecnologias Usada -->
-                        <div class="tech-stack-row">
-                            <span class="tech-tag"><i class="fa-solid fa-bolt"></i> Next.js 16</span>
-                            <span class="tech-tag"><i class="fa-brands fa-react"></i> React 19</span>
-                            <span class="tech-tag"><i class="fa-solid fa-code"></i> TypeScript Estrito</span>
-                            <span class="tech-tag"><i class="fa-solid fa-database"></i> PostgreSQL / Supabase</span>
-                            <span class="tech-tag"><i class="fa-solid fa-eye"></i> OCR & PDF Engine</span>
-                            <span class="tech-tag"><i class="fa-solid fa-vial-circle-check"></i> 81 Vitest</span>
-                        </div>
-
-                        <!-- Ações -->
-                        <div class="flagship-actions">
-                            <a href="https://cln.com.br" target="_blank" rel="noopener noreferrer" class="btn btn-primary" title="Acessar o site público do CLN Eventos">
-                                <i class="fa-solid fa-arrow-up-right-from-square"></i> Acessar Site Público
-                            </a>
-                            <a href="#contato" class="btn btn-outline" title="Solicitar apresentação técnica do CLN App">
-                                <i class="fa-solid fa-comments"></i> Solicitar Apresentação
-                            </a>
-                        </div>
-                        <div class="domain-note">
-                            <i class="fa-solid fa-shield-halved"></i> Área pública em <code>cln.com.br</code> • Painel operacional e código-fonte restritos à empresa cliente.
-                        </div>
-                    </div>
-
-                    <div class="flagship-visual">
-                        <div class="app-mockup-frame">
-                            <div class="mockup-header">
-                                <div class="mockup-dots">
-                                    <span class="dot-red"></span>
-                                    <span class="dot-yellow"></span>
-                                    <span class="dot-green"></span>
-                                </div>
-                                <div class="mockup-url">https://cln.com.br</div>
-                            </div>
-                            <div class="mockup-body">
-                                <div class="mockup-card-metric">
-                                    <span>Dossiê Pós-Contrato</span>
-                                    <strong>6 Verticais Integradas</strong>
-                                    <div class="mini-bar"><div class="mini-fill fill-1"></div></div>
-                                </div>
-                                <div class="mockup-card-metric">
-                                    <span>Acervo & Infraestrutura</span>
-                                    <strong>93+ Itens & Kits Logísticos</strong>
-                                    <div class="mini-bar"><div class="mini-fill fill-2"></div></div>
-                                </div>
-                                <div class="mockup-card-metric">
-                                    <span>Conformidade Fiscal</span>
-                                    <strong>LGPD & CNPJ Alfanumérico 2026</strong>
-                                    <div class="mini-bar"><div class="mini-fill fill-3"></div></div>
-                                </div>
-                                <div class="mockup-status-box status-protected">
-                                    <i class="fa-solid fa-shield-halved"></i>
-                                    <div>
-                                        <p><strong>Qualidade & Blindagem: 81 Testes Vitest</strong></p>
-                                        <p class="text-muted">Next.js 16 • TypeScript Estrito • Acesso Corporativo Restrito</p>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Seção Soluções e Capacidades -->
+        <!-- Seção 1: Dois Caminhos / Soluções -->
         <section class="section solutions-section" id="solucoes">
             <div class="container">
                 <div class="section-header">
-                    <div class="section-tag"><i class="fa-solid fa-gears"></i> Expertise Técnica</div>
-                    <h2 class="section-title">Soluções Corporativas de Ponta a Ponta</h2>
+                    <div class="section-tag"><i class="fa-solid fa-layer-group"></i> Como Podemos Trabalhar Juntos</div>
+                    <h2 class="section-title">Dois Caminhos Claros para o Momento do Seu Negócio</h2>
                     <p class="section-desc">
-                        Engenharia prática direcionada para criar softwares seguros, resilientes e orientados ao crescimento de operações comerciais.
+                        Sem pacote engessado e sem linguagem complicada. Escolha o formato que resolve o seu gargalo hoje.
                     </p>
                 </div>
 
-                <div class="cards-grid">
-                    <div class="solution-card">
-                        <div class="card-icon"><i class="fa-solid fa-cubes"></i></div>
-                        <h3>Sistemas Corporativos & ERP</h3>
-                        <p>
-                            Desenvolvimento de aplicações web empresariais modulares, modelagem relacional de bancos de dados de alta capacidade e regras de negócio com validação estrita.
-                        </p>
-                        <ul class="card-points">
-                            <li><i class="fa-solid fa-check"></i> Controle de vendas, compras e faturamento</li>
-                            <li><i class="fa-solid fa-check"></i> Módulos fiscais e DRE integrado</li>
-                            <li><i class="fa-solid fa-check"></i> Controle de acesso RBAC com trilha de auditoria</li>
+                <div class="plans-grid">
+                    <!-- Frente 1: Pequenos Negócios -->
+                    <article class="plan-card">
+                        <div class="plan-header">
+                            <span class="plan-eyebrow">Para Pequenos Negócios &amp; Marcas Autorais</span>
+                            <h3>Vitrines Editoriais de Vendas</h3>
+                            <p class="plan-lead">
+                                Para quem já tem um produto bonito no Instagram, mas perde vendas por não ter um site rápido, confiável e com orçamento fácil no WhatsApp.
+                            </p>
+                        </div>
+
+                        <div class="plan-price-box">
+                            <div class="price-main">A partir de <strong>R$ 1.200</strong></div>
+                            <div class="price-sub">Parcelado no cartão • ou Entrada + R$ 149/mês com atualizações</div>
+                        </div>
+
+                        <ul class="plan-features">
+                            <li><i class="fa-solid fa-check"></i> Design editorial exclusivo com a identidade da sua marca</li>
+                            <li><i class="fa-solid fa-check"></i> Catálogo filtrável + orçamento pré-montado no WhatsApp</li>
+                            <li><i class="fa-solid fa-check"></i> Página de links própria (substitui o Linktree) + SEO local no Google</li>
+                            <li><i class="fa-solid fa-check"></i> <strong>Hospedagem gratuita (R$ 0/mês)</strong> em servidor ultrarrápido</li>
+                            <li><i class="fa-solid fa-plus"></i> <em>Opcional:</em> ferramenta interativa exclusiva (provador de logo, calculadora ou simulador)</li>
                         </ul>
+
+                        <div class="plan-footer">
+                            <a href="https://wa.me/5511970366918?text=Oi%20Fernanda!%20Tenho%20um%20pequeno%20neg%C3%B3cio%20e%20quero%20saber%20sobre%20a%20Vitrine%20Editorial%20de%20Vendas." target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-full">
+                                <i class="fa-brands fa-whatsapp"></i> Quero uma Vitrine de Vendas
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Frente 2: Empresas Médias -->
+                    <article class="plan-card plan-featured">
+                        <div class="plan-ribbon">Gestão Completa Incluída</div>
+                        <div class="plan-header">
+                            <span class="plan-eyebrow">Para Empresas em Crescimento (B2B &amp; Serviços)</span>
+                            <h3>Site + Sistema de Gestão Sob Medida</h3>
+                            <p class="plan-lead">
+                                Para empresas presas em planilhas que precisam unir vendas, equipe, estoque, contratos e financeiro em uma plataforma própria — com gestão mensal incluída.
+                            </p>
+                        </div>
+
+                        <div class="plan-price-box">
+                            <div class="price-main">Projeto sob <strong>Diagnóstico</strong></div>
+                            <div class="price-sub">Implantação por etapas + Gestão, nuvem e evoluções mensais</div>
+                        </div>
+
+                        <ul class="plan-features">
+                            <li><i class="fa-solid fa-check"></i> Site institucional/comercial integrado ao seu painel interno</li>
+                            <li><i class="fa-solid fa-check"></i> Simuladores de orçamento, contratos digitais e geração de PDFs</li>
+                            <li><i class="fa-solid fa-check"></i> Módulos operacionais sob medida (CRM, estoque, escalas, financeiro)</li>
+                            <li><i class="fa-solid fa-check"></i> <strong>Gestão mensal incluída:</strong> nuvem, segurança, suporte e melhorias contínuas</li>
+                            <li><i class="fa-solid fa-check"></i> Conformidade LGPD, controle de acessos e auditoria</li>
+                        </ul>
+
+                        <div class="plan-footer">
+                            <a href="https://wa.me/5511970366918?text=Oi%20Fernanda!%20Quero%20conversar%20sobre%20um%20Site%20%2B%20Sistema%20de%20Gest%C3%A3o%20sob%20medida%20para%20a%20minha%20empresa." target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-full">
+                                <i class="fa-brands fa-whatsapp"></i> Agendar Diagnóstico Empresarial
+                            </a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção 2: Portfólio de Projetos Reais & Em Implantação -->
+        <section class="section portfolio-section" id="portfolio">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-tag"><i class="fa-solid fa-briefcase"></i> Portfólio Real</div>
+                    <h2 class="section-title">Projetos em Produção &amp; Em Implantação</h2>
+                    <p class="section-desc">
+                        Cada entrega abaixo foi construída para um negócio real — sem templates prontos, pensada para gerar vendas e organizar a rotina.
+                    </p>
+                </div>
+
+                <!-- Case Destaque: CLN App -->
+                <article class="case-featured">
+                    <div class="case-content">
+                        <div class="status-row">
+                            <span class="status-badge status-live"><span class="dot"></span> Case Real em Produção</span>
+                            <span class="category-pill">Empresa Média • Gestão 360°</span>
+                        </div>
+
+                        <h3>CLN Eventos — Do Orçamento Comercial à Operação no Estande</h3>
+                        <p>
+                            Plataforma completa desenvolvida sob medida para uma operação real de gastronomia e logística em grandes feiras e congressos corporativos. Conecta vendas, cozinha central, almoxarifado, escalas de equipe e financeiro em um único sistema.
+                        </p>
+
+                        <div class="case-highlights">
+                            <div class="highlight-item">
+                                <i class="fa-solid fa-file-signature"></i>
+                                <span><strong>Comercial &amp; Contratos:</strong> simulador de cardápios, dimensionamento de equipe e PDFs timbrados com LGPD.</span>
+                            </div>
+                            <div class="highlight-item">
+                                <i class="fa-solid fa-kitchen-set"></i>
+                                <span><strong>Cozinha &amp; Logística:</strong> ordens de produção, leitura de fichas via OCR, controle de kits e romaneio.</span>
+                            </div>
+                            <div class="highlight-item">
+                                <i class="fa-solid fa-users-gear"></i>
+                                <span><strong>Staff &amp; CRM Executivo:</strong> escalas por estande com trava contratual e dossiê pós-contrato em 6 verticais.</span>
+                            </div>
+                            <div class="highlight-item">
+                                <i class="fa-solid fa-wallet"></i>
+                                <span><strong>Financeiro Integrado:</strong> controle completo de contas a pagar e a receber vinculado aos contratos e eventos.</span>
+                            </div>
+                        </div>
+
+                        <div class="tech-stack-row">
+                            <span class="tech-tag">Next.js 16</span>
+                            <span class="tech-tag">TypeScript</span>
+                            <span class="tech-tag">PostgreSQL / Supabase</span>
+                            <span class="tech-tag">OCR &amp; PDF Engine</span>
+                            <span class="tech-tag">81 Testes Automatizados</span>
+                        </div>
+
+                        <div class="case-actions">
+                            <a href="https://cln.com.br" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i> Acessar cln.com.br
+                            </a>
+                            <a href="https://wa.me/5511970366918?text=Oi%20Fernanda!%20Vi%20o%20case%20do%20CLN%20App%20e%20quero%20saber%20como%20funciona%20um%20sistema%20sob%20medida%20para%20minha%20empresa." target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+                                <i class="fa-solid fa-comments"></i> Quero algo nesse nível
+                            </a>
+                        </div>
+                        <p class="case-footnote">
+                            <i class="fa-solid fa-lock"></i> Área pública em <code>cln.com.br</code> • Painel interno de gestão restrito à empresa cliente.
+                        </p>
                     </div>
 
-                    <div class="solution-card">
-                        <div class="card-icon"><i class="fa-solid fa-cloud"></i></div>
-                        <h3>Cloud, DevOps & Infraestrutura</h3>
+                    <div class="case-visual">
+                        <div class="mockup-window">
+                            <div class="mockup-bar">
+                                <span class="m-dot red"></span>
+                                <span class="m-dot yellow"></span>
+                                <span class="m-dot green"></span>
+                                <span class="m-url">https://cln.com.br</span>
+                            </div>
+                            <div class="mockup-content">
+                                <div class="m-metric">
+                                    <span>Dossiê Pós-Contrato</span>
+                                    <strong>6 Verticais Integradas</strong>
+                                    <div class="m-bar"><div class="m-fill w-90"></div></div>
+                                </div>
+                                <div class="m-metric">
+                                    <span>Acervo &amp; Infraestrutura</span>
+                                    <strong>93+ Itens &amp; Kits Logísticos</strong>
+                                    <div class="m-bar"><div class="m-fill w-80"></div></div>
+                                </div>
+                                <div class="m-metric">
+                                    <span>Conformidade Fiscal</span>
+                                    <strong>LGPD &amp; CNPJ Alfanumérico 2026</strong>
+                                    <div class="m-bar"><div class="m-fill w-100"></div></div>
+                                </div>
+                                <div class="m-status ok">
+                                    <i class="fa-solid fa-shield-halved"></i>
+                                    <div>
+                                        <strong>Em Produção Ativa</strong>
+                                        <span>Área pública + gestão corporativa privada</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Grid com os 2 Projetos em Implantação (Pequenos Negócios) -->
+                <div class="projects-grid">
+                    <!-- Confectah Ecobags -->
+                    <article class="project-card">
+                        <div class="status-row">
+                            <span class="status-badge status-progress"><span class="dot"></span> Em Implantação</span>
+                            <span class="category-pill">Pequeno Negócio • Interativo</span>
+                        </div>
+
+                        <h3>Confectah Ecobags</h3>
                         <p>
-                            Arquitetura em nuvem resiliente, conteinerização determinística com Docker e automação de deploys com foco em segurança e baixo custo operacional.
+                            Vitrine editorial sob medida para marca artesanal de ecobags personalizáveis, com catálogo filtrável por ocasião, comparador de tamanhos e orçamento automático no WhatsApp.
                         </p>
-                        <ul class="card-points">
-                            <li><i class="fa-solid fa-check"></i> Deploy serverless e auto-scaling no GCP</li>
-                            <li><i class="fa-solid fa-check"></i> Containers seguros sem privilégios de root</li>
-                            <li><i class="fa-solid fa-check"></i> Validação contra vulnerabilidades OWASP</li>
-                        </ul>
+
+                        <div class="feature-callout">
+                            <i class="fa-solid fa-wand-magic-sparkles"></i>
+                            <div>
+                                <strong>Diferencial exclusivo: Provador Interativo de Logo</strong>
+                                <span>O cliente sobe a própria logo (PNG/JPG/SVG), testa 3 estilos de estampa no algodão cru e baixa a prévia em PNG para fechar o pedido.</span>
+                            </div>
+                        </div>
+
+                        <div class="tech-stack-row">
+                            <span class="tech-tag">HTML5 Canvas</span>
+                            <span class="tech-tag">Cloudflare Pages (R$ 0/mês)</span>
+                            <span class="tech-tag">Orçamento WhatsApp</span>
+                        </div>
+
+                        <div class="card-actions">
+                            <a href="https://confectah-demo.pages.dev/#provador" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i> Testar Provador ao Vivo
+                            </a>
+                            <a href="https://confectah-demo.pages.dev/" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+                                Ver Vitrine
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Olivia's Doces -->
+                    <article class="project-card">
+                        <div class="status-row">
+                            <span class="status-badge status-progress"><span class="dot"></span> Em Implantação</span>
+                            <span class="category-pill">Pequeno Negócio • SEO Local</span>
+                        </div>
+
+                        <h3>Olivia's Doces Artesanais</h3>
+                        <p>
+                            Site editorial artesanal desenvolvido para confeitaria sob encomenda em Cotia/Granja Viana, focado em atrair buscas orgânicas no Google e converter pedidos direto no WhatsApp e iFood.
+                        </p>
+
+                        <div class="feature-callout">
+                            <i class="fa-solid fa-magnifying-glass-location"></i>
+                            <div>
+                                <strong>Foco em Conversão &amp; Google Local</strong>
+                                <span>Cardápio filtrável com pedido pré-preenchido por doce, página <code>/links</code> substituindo o Linktree e estrutura Schema.org para SEO local.</span>
+                            </div>
+                        </div>
+
+                        <div class="tech-stack-row">
+                            <span class="tech-tag">Astro 5 + Tailwind</span>
+                            <span class="tech-tag">SEO Local (Schema.org)</span>
+                            <span class="tech-tag">Cloudflare Pages (R$ 0/mês)</span>
+                        </div>
+
+                        <div class="card-actions">
+                            <a href="https://olivias-doces.pages.dev" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i> Ver Vitrine ao Vivo
+                            </a>
+                            <a href="https://olivias-doces.pages.dev/links" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+                                Ver Página /links
+                            </a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção 3: Laboratório de Capacidade (Atlas ERP - Claramente DEMO) -->
+        <section class="section lab-section" id="laboratorio">
+            <div class="container">
+                <div class="lab-card">
+                    <div class="lab-header">
+                        <div class="status-row">
+                            <span class="status-badge status-demo"><i class="fa-solid fa-flask"></i> Demo Interativa • Ambiente Simulado</span>
+                            <span class="category-pill">Laboratório NandaTech</span>
+                        </div>
+                        <h2>Atlas ERP — Demonstração de Capacidade Técnica</h2>
+                        <div class="demo-disclaimer">
+                            <i class="fa-solid fa-circle-info"></i>
+                            <p>
+                                <strong>Nota de transparência:</strong> o Atlas ERP <strong>não é um cliente real</strong>. É um sistema demonstrativo com dados fictícios criado pela NandaTech para você testar ao vivo, em 1 clique, o nível de arquitetura, velocidade e segurança que conseguimos construir sob medida para a sua empresa.
+                            </p>
+                        </div>
                     </div>
 
-                    <div class="solution-card">
-                        <div class="card-icon"><i class="fa-solid fa-robot"></i></div>
-                        <h3>Automação & RPA Inteligente</h3>
-                        <p>
-                            Eliminação de tarefas manuais e repetitivas por meio de scripts de extração, tratamento massivo de dados e integração automatizada de dados corporativos.
-                        </p>
-                        <ul class="card-points">
-                            <li><i class="fa-solid fa-check"></i> Web Scraping de bases de dados de contatos</li>
-                            <li><i class="fa-solid fa-check"></i> Higienização e validação de documentos (CNPJ/CPF)</li>
-                            <li><i class="fa-solid fa-check"></i> Pipelines de integração contínua com CRM</li>
-                        </ul>
+                    <div class="lab-grid">
+                        <div class="lab-info">
+                            <p>
+                                Hospedado em nuvem escalável (Google Cloud Run + MySQL 8.4) com <strong>166 testes automatizados</strong> e blindagem de segurança OWASP, o laboratório demonstra módulos integrados de gestão empresarial:
+                            </p>
+                            <ul class="lab-list">
+                                <li><i class="fa-solid fa-truck-fast"></i> Gestão de frotas, motoristas e rotas de entrega (dados simulados)</li>
+                                <li><i class="fa-solid fa-file-invoice-dollar"></i> Fluxo de vendas, faturamento e validação fiscal padrão NF-e</li>
+                                <li><i class="fa-solid fa-chart-pie"></i> Financeiro completo com DRE dinâmico e controle de acesso por perfil</li>
+                                <li><i class="fa-solid fa-shield-halved"></i> Trilha de auditoria imutável e proteção anti-sabotagem no modo demo</li>
+                            </ul>
+
+                            <div class="case-actions">
+                                <a href="https://erpatlas.nandatech.com.br" target="_blank" rel="noopener noreferrer" class="btn btn-demo">
+                                    <i class="fa-solid fa-play"></i> Testar Demo em 1 Clique
+                                </a>
+                                <a href="https://github.com/nandacarat-tech/AtlasERP" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+                                    <i class="fa-brands fa-github"></i> Ver Código no GitHub
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="lab-meta">
+                            <div class="lab-stat">
+                                <span class="lab-stat-label">Tipo de Projeto</span>
+                                <strong>Vitrine Técnica Interativa (Dados Fictícios)</strong>
+                            </div>
+                            <div class="lab-stat">
+                                <span class="lab-stat-label">Infraestrutura</span>
+                                <strong>Google Cloud Run + Cloud SQL MySQL 8.4</strong>
+                            </div>
+                            <div class="lab-stat">
+                                <span class="lab-stat-label">Qualidade &amp; Segurança</span>
+                                <strong>166 Testes Pytest • Padrão OWASP</strong>
+                            </div>
+                            <div class="lab-stat">
+                                <span class="lab-stat-label">Acesso Rápido</span>
+                                <code>erpatlas.nandatech.com.br</code>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- Seção Liderança Técnica & Trajetória -->
+        <!-- Seção 4: Sobre a Fernanda -->
         <section class="section about-section" id="sobre">
             <div class="container">
                 <div class="about-grid">
                     <div class="about-image-wrapper">
                         <div class="image-frame">
                             <img src="foto_linkedin_profissional.jpeg" alt="Fernanda Caratanasov - Fundadora da NandaTech">
-                            <div class="image-accent"></div>
                         </div>
                         <div class="about-badge">
                             <strong>Fernanda Caratanasov</strong>
-                            <span>Fundadora & Líder Técnica</span>
+                            <span>Fundadora • Gestão &amp; Engenharia de Software</span>
                         </div>
                     </div>
 
                     <div class="about-text-content">
-                        <div class="section-tag"><i class="fa-solid fa-compass"></i> Visão & Liderança</div>
-                        <h2>Onde a Experiência Operacional Encontra a Engenharia</h2>
-                        
+                        <div class="section-tag"><i class="fa-solid fa-compass"></i> Quem Está Por Trás</div>
+                        <h2>Vivência Real de Negócio + Rigor de Engenharia</h2>
+
                         <p>
-                            Minha trajetória profissional une dois mundos que raramente conversam com a mesma profundidade: a <strong>vivência real na gestão de negócios</strong> e a <strong>rigorosidade técnica da engenharia de software e DevOps</strong>.
+                            A maioria dos desenvolvedores só entende de código — e a maioria dos gestores sofre para traduzir o que a empresa precisa para a tecnologia. A <strong>NandaTech</strong> nasceu exatamente na união desses dois mundos.
                         </p>
                         <p>
-                            Com mais de uma década atuando em operações corporativas complexas — da logística e finanças de empresas de eventos à liderança no setor empresarial —, compreendo os gargalos reais que custam tempo e dinheiro às organizações.
-                        </p>
-                        <p>
-                            Essa bagagem me motivou a fundar a <strong>NandaTech</strong> e desenvolver soluções como o <strong>Atlas ERP</strong>: softwares que não são meros exercícios de código, mas ferramentas robustas, auditadas e projetadas para suportar operações de verdade com alta disponibilidade e conformidade em nuvem.
+                            Com mais de uma década atuando na gestão real de operações complexas — de logística e finanças em eventos corporativos à liderança empresarial —, eu construo sites e sistemas pensando primeiro no <strong>caixa, no tempo da equipe e na experiência de quem compra</strong>.
                         </p>
 
                         <div class="credentials-row">
                             <div class="credential-item">
-                                <i class="fa-solid fa-graduation-cap"></i>
-                                <span>DevOps & Infraestrutura</span>
+                                <i class="fa-solid fa-briefcase"></i>
+                                <span>+10 Anos em Gestão</span>
                             </div>
                             <div class="credential-item">
-                                <i class="fa-solid fa-network-wired"></i>
-                                <span>Arquitetura Cloud & Redes</span>
+                                <i class="fa-solid fa-code"></i>
+                                <span>Desenvolvimento Sob Medida</span>
                             </div>
                             <div class="credential-item">
-                                <i class="fa-solid fa-user-shield"></i>
-                                <span>Segurança da Informação & OWASP</span>
+                                <i class="fa-solid fa-cloud"></i>
+                                <span>Cloud, DevOps &amp; Segurança</span>
                             </div>
                         </div>
                     </div>
@@ -469,23 +493,54 @@
             </div>
         </section>
 
-        <!-- Seção de Contato -->
+        <!-- Seção 5: Como Funciona (Quebra de Objeção / CRO) -->
+        <section class="section process-section" id="como-funciona">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-tag"><i class="fa-solid fa-route"></i> Sem Complicação</div>
+                    <h2 class="section-title">Do Primeiro Oi ao Projeto no Ar em 3 Passos</h2>
+                    <p class="section-desc">
+                        Você não precisa entender de tecnologia. Eu cuido da parte técnica para você focar nas suas vendas.
+                    </p>
+                </div>
+
+                <div class="process-grid">
+                    <div class="process-step">
+                        <div class="step-num">01</div>
+                        <h3>Diagnóstico Rápido no WhatsApp</h3>
+                        <p>Você me conta o que vende ou qual processo quer organizar. Em poucos minutos eu te digo o caminho mais econômico e eficiente.</p>
+                    </div>
+                    <div class="process-step">
+                        <div class="step-num">02</div>
+                        <h3>Proposta Clara &amp; Prévia Visual</h3>
+                        <p>Sem letras miúdas: escopo fechado, prazo combinado e você acompanha a cara real do seu site ou sistema antes de ir ao ar.</p>
+                    </div>
+                    <div class="process-step">
+                        <div class="step-num">03</div>
+                        <h3>Entrega no Ar + Suporte</h3>
+                        <p>Configuro domínio, WhatsApp e publicação. Se escolher o plano com gestão mensal, continuo cuidando das atualizações para você.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção 6: Contato & Diagnóstico -->
         <section class="section contact-section" id="contato">
             <div class="container">
                 <div class="contact-card">
                     <div class="contact-header">
-                        <div class="section-tag"><i class="fa-solid fa-paper-plane"></i> Conexões & Negócios</div>
-                        <h2>Vamos Construir o Próximo Projeto Juntos?</h2>
+                        <div class="section-tag"><i class="fa-solid fa-paper-plane"></i> Próximo Passo</div>
+                        <h2>Vamos Tirar o Seu Projeto do Papel?</h2>
                         <p>
-                            Seja para conhecer a arquitetura do Atlas ERP, discutir oportunidades de engenharia de software corporativa ou avaliar projetos de automação e cloud.
+                            Me chame no WhatsApp e conte rapidamente o que você vende ou o que precisa organizar hoje. Eu te respondo com um caminho prático e transparente.
                         </p>
                     </div>
 
                     <div class="contact-buttons-grid">
-                        <a href="https://wa.me/5511970366918" target="_blank" rel="noopener noreferrer" class="contact-btn whatsapp">
+                        <a href="https://wa.me/5511970366918?text=Oi%20Fernanda!%20Vim%20pelo%20site%20da%20NandaTech%20e%20quero%20conversar%20sobre%20um%20projeto." target="_blank" rel="noopener noreferrer" class="contact-btn whatsapp">
                             <i class="fa-brands fa-whatsapp"></i>
                             <div>
-                                <strong>WhatsApp Corporativo</strong>
+                                <strong>WhatsApp Direto</strong>
                                 <span>(11) 97036-6918</span>
                             </div>
                         </a>
@@ -493,15 +548,15 @@
                         <a href="https://www.linkedin.com/in/fernanda-caratanasov-73220a314/" target="_blank" rel="noopener noreferrer" class="contact-btn linkedin">
                             <i class="fa-brands fa-linkedin"></i>
                             <div>
-                                <strong>LinkedIn Profissional</strong>
-                                <span>Conectar no perfil</span>
+                                <strong>LinkedIn</strong>
+                                <span>Fernanda Caratanasov</span>
                             </div>
                         </a>
 
                         <a href="https://github.com/nandacarat-tech" target="_blank" rel="noopener noreferrer" class="contact-btn github">
                             <i class="fa-brands fa-github"></i>
                             <div>
-                                <strong>GitHub Corporativo</strong>
+                                <strong>GitHub</strong>
                                 <span>@nandacarat-tech</span>
                             </div>
                         </a>
@@ -511,30 +566,28 @@
         </section>
     </main>
 
-    <!-- Rodapé Corporativo -->
+    <!-- Rodapé -->
     <footer class="footer">
         <div class="container footer-content">
             <div class="footer-brand">
                 <div class="brand-text">NANDA<span>TECH</span></div>
-                <p>Engenharia de Software, Cloud & Automação Inteligente.</p>
+                <p>Sites sob medida que vendem &amp; sistemas que organizam empresas.</p>
             </div>
-            
+
             <div class="footer-links">
-                <a href="#hero">Início</a>
-                <a href="https://erpatlas.nandatech.com.br" target="_blank" rel="noopener noreferrer">Atlas ERP</a>
-                <a href="#cln-app">CLN App</a>
                 <a href="#solucoes">Soluções</a>
-                <a href="#sobre">Liderança</a>
+                <a href="#portfolio">Portfólio</a>
+                <a href="#laboratorio">Laboratório</a>
+                <a href="#sobre">Sobre</a>
                 <a href="#contato">Contato</a>
             </div>
 
             <div class="footer-bottom">
-                <p>&copy; 2026 NandaTech. Todos os direitos reservados. Domínio oficial: <code>nandatech.com.br</code></p>
+                <p>&copy; 2026 NandaTech • <code>nandatech.com.br</code></p>
             </div>
         </div>
     </footer>
 
-    <!-- Script Interativo -->
     <script src="script.js?v=3"></script>
 </body>
-</html>
+</html>

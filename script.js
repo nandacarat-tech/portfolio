@@ -10,19 +10,19 @@ document.addEventListener('DOMContentLoaded', () => {
     const body = document.body;
 
     const savedTheme = localStorage.getItem('nandatech-theme');
-    if (savedTheme === 'light') {
-        body.classList.remove('dark-theme');
-        body.classList.add('light-theme');
-        if (themeIcon) {
-            themeIcon.classList.remove('fa-sun');
-            themeIcon.classList.add('fa-moon');
-        }
-    } else {
-        body.classList.add('dark-theme');
+    if (savedTheme === 'dark') {
         body.classList.remove('light-theme');
+        body.classList.add('dark-theme');
         if (themeIcon) {
             themeIcon.classList.remove('fa-moon');
             themeIcon.classList.add('fa-sun');
+        }
+    } else {
+        body.classList.add('light-theme');
+        body.classList.remove('dark-theme');
+        if (themeIcon) {
+            themeIcon.classList.remove('fa-sun');
+            themeIcon.classList.add('fa-moon');
         }
     }
 
